@@ -1,0 +1,32 @@
+
+area hub {
+  name "Hub"
+  width 2000
+  theme "hub"
+  spawn 100 440
+  platform 0 520 2000 90
+  platform 300 430 200 24
+  platform 700 340 200 24
+  enemy patrol at 500 470 hp 30
+  enemy chaser at 800 470 hp 30
+  enemy shooter at 1100 470 hp 30
+  enemy flyer at 900 250 hp 30
+  fragment at 99999 380
+}
+boss guardiao {
+  name "Guardião"
+  hp 900
+  phases 3
+  area hub
+  at 1700 430
+}
+mission kind main id "principal" title "Principal" goal_fragments 1
+mission kind side id "s1" title "S1" goal_coins 10
+mission kind side id "s2" title "S2" goal_enemies 5
+mission kind side id "s3" title "S3" goal_secrets 1
+mission kind side id "s4" title "S4" goal_areas 1
+mission kind side id "s5" title "S5" goal_purchases 1
+item id "pocao" name "Poção" price 25 effect potion amount 1
+unlock id "double_jump" name "Pulo Duplo" level 2 xp 60
+unlock id "dash" name "Dash" level 3 xp 160
+unlock id "nova" name "Nova" level 4 xp 300

@@ -1,0 +1,2 @@
+entity Player {
+ state hp: int = 1

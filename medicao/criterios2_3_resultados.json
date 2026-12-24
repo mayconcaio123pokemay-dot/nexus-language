@@ -1,0 +1,699 @@
+{
+ "rotulos": {
+  "MEDIDO": "contado/executado por este script nesta rodada",
+  "PISO": "limite inferior declarado do manual; nao e medicao de jogo manual real (nenhum foi escrito)"
+ },
+ "ambiente": {
+  "tipo": "VM (nunca Moto G9 Play)",
+  "sistema": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "cpus_logicas": 4,
+  "node": "v24.22.1"
+ },
+ "gerado_em_unix": 1798142011,
+ "criterio2": {
+  "fonte_nexus_MEDIDO": {
+   "arquivos": 2,
+   "linhas_fisicas": 254,
+   "linhas_nao_vazias": 236,
+   "linhas_codigo_aprox": 230,
+   "bytes": 7289,
+   "detalhe": [
+    {
+     "arquivo": "nexus-language/game/reino-partido.nx",
+     "linhas_fisicas": 97,
+     "linhas_nao_vazias": 87,
+     "linhas_codigo_aprox": 84,
+     "bytes": 2339,
+     "sha256": "423848f3c4ec8574ca6cd0172e89d8be9d5a43680ad3335d8795e380cbfc273c"
+    },
+    {
+     "arquivo": "nexus-language/game/mundo.nxd",
+     "linhas_fisicas": 157,
+     "linhas_nao_vazias": 149,
+     "linhas_codigo_aprox": 146,
+     "bytes": 4950,
+     "sha256": "015c0eb55c44c12d043a1fcec7484311855d3dc28db1cfaf657548af955bde52"
+    }
+   ]
+  },
+  "fonte_alterada_entre_destinos_linhas_MEDIDO": 0,
+  "como_o_zero_foi_verificado": "os 3 destinos consomem a mesma NIR regenerada dos mesmos 2 arquivos (hashes acima); build/nir.json e build/godot/nir.json em disco sao iguais a NIR regenerada (ver nir_em_disco); nenhum backend le a fonte .nx/.nxd nem pede edicao nela — adaptacoes de hardware vivem no backend/runtime e estao declaradas em build/gb/adaptacoes.json",
+  "nir_em_disco_MEDIDO": {
+   "build/nir.json": {
+    "existe": true,
+    "igual_a_nir_regenerada": true,
+    "linhas_fisicas": 1710,
+    "bytes": 21233,
+    "sha256": "8503434f5a654891a8c313dbdb69e2fd645b87a81b734c8876f33fafa8f11dd5"
+   },
+   "build/godot/nir.json": {
+    "existe": true,
+    "igual_a_nir_regenerada": true,
+    "linhas_fisicas": 1710,
+    "bytes": 21233,
+    "sha256": "8503434f5a654891a8c313dbdb69e2fd645b87a81b734c8876f33fafa8f11dd5"
+   }
+  },
+  "nir_tamanho_MEDIDO": {
+   "json_compacto_bytes": 12831,
+   "json_compacto_linhas": 1,
+   "json_legivel_bytes": 21233,
+   "json_legivel_linhas": 1710
+  },
+  "itens_conteudo_nir_MEDIDO": {
+   "areas": 4,
+   "plataformas": 38,
+   "portais": 6,
+   "inimigos": 29,
+   "fragmentos": 30,
+   "moedas": 64,
+   "segredos": 6,
+   "decoracoes": 13,
+   "missoes": 6,
+   "itens_loja": 5,
+   "desbloqueios": 3,
+   "chefoes": 1
+  },
+  "itens_conteudo_total_MEDIDO": 205,
+  "declaracoes_logica_nir_MEDIDO": {
+   "entidades": 5,
+   "estados": 17,
+   "eventos": 16,
+   "acoes_entrada": 10,
+   "sistemas": 4,
+   "regras": 3,
+   "capacidades": 3
+  },
+  "ponto_loja_MEDIDO": 1,
+  "nota_itens": "total segue a mesma definicao de categorias da Fase 6 para comparabilidade; o ponto da loja (1) e spawns (4) NAO entram no total, como antes — declarados a parte",
+  "custo_total_nexus": {
+   "grupos_MEDIDO": {
+    "compilador_nucleo_py": {
+     "arquivos": 6,
+     "linhas_fisicas": 795,
+     "linhas_nao_vazias": 732,
+     "linhas_codigo_aprox": 723,
+     "bytes": 38258,
+     "detalhe": [
+      {
+       "arquivo": "nexus-language/nexus/__init__.py",
+       "linhas_fisicas": 2,
+       "linhas_nao_vazias": 2,
+       "linhas_codigo_aprox": 2,
+       "bytes": 99,
+       "sha256": "cb8a238f27a1f7975b034e593216e2611c832df97b59133d54e7b2af99f50956"
+      },
+      {
+       "arquivo": "nexus-language/nexus/lexer.py",
+       "linhas_fisicas": 69,
+       "linhas_nao_vazias": 64,
+       "linhas_codigo_aprox": 64,
+       "bytes": 2730,
+       "sha256": "e31c9cb05d6a2767d2259c4a43a0a998fb734c32d6a8dc9b909e54a1d1e45c1c"
+      },
+      {
+       "arquivo": "nexus-language/nexus/parser.py",
+       "linhas_fisicas": 396,
+       "linhas_nao_vazias": 365,
+       "linhas_codigo_aprox": 361,
+       "bytes": 17733,
+       "sha256": "75888c6539475b055937e1fe9d79786d6f5abeb28d0e07f19526bf1f8a4f488d"
+      },
+      {
+       "arquivo": "nexus-language/nexus/analyzer.py",
+       "linhas_fisicas": 212,
+       "linhas_nao_vazias": 201,
+       "linhas_codigo_aprox": 196,
+       "bytes": 13177,
+       "sha256": "306644c24805491cc8ba3aac1ee6ad875fdc659f9094894c4b66e5052f9c331d"
+      },
+      {
+       "arquivo": "nexus-language/nexus/errors.py",
+       "linhas_fisicas": 23,
+       "linhas_nao_vazias": 18,
+       "linhas_codigo_aprox": 18,
+       "bytes": 770,
+       "sha256": "cb561bb8138e2788de51bdffbb1d0dd0ab164f627af2a52b4be96edadda37597"
+      },
+      {
+       "arquivo": "nexus-language/nexus/cli.py",
+       "linhas_fisicas": 93,
+       "linhas_nao_vazias": 82,
+       "linhas_codigo_aprox": 82,
+       "bytes": 3749,
+       "sha256": "8280735abbc9756d02656be9cbff9c9e7cf07141e4c7abe98a0f0f2905e4a66d"
+      }
+     ]
+    },
+    "backend_js_py": {
+     "arquivos": 1,
+     "linhas_fisicas": 100,
+     "linhas_nao_vazias": 91,
+     "linhas_codigo_aprox": 89,
+     "bytes": 4786,
+     "detalhe": [
+      {
+       "arquivo": "nexus-language/nexus/backend_js.py",
+       "linhas_fisicas": 100,
+       "linhas_nao_vazias": 91,
+       "linhas_codigo_aprox": 89,
+       "bytes": 4786,
+       "sha256": "e924735127767e40d12c1dca6cc2e9f2494bdf30909ef055dfe2f58d4599e566"
+      }
+     ]
+    },
+    "backend_gdscript_py": {
+     "arquivos": 1,
+     "linhas_fisicas": 205,
+     "linhas_nao_vazias": 179,
+     "linhas_codigo_aprox": 175,
+     "bytes": 6950,
+     "detalhe": [
+      {
+       "arquivo": "nexus-language/nexus/backend_gdscript.py",
+       "linhas_fisicas": 205,
+       "linhas_nao_vazias": 179,
+       "linhas_codigo_aprox": 175,
+       "bytes": 6950,
+       "sha256": "442f01baa95c4c6ae7a5745ab70dd3b9c08cd385d0c35bb8cd17b6b358771ad3"
+      }
+     ]
+    },
+    "backend_c_gbdk_py": {
+     "arquivos": 1,
+     "linhas_fisicas": 980,
+     "linhas_nao_vazias": 910,
+     "linhas_codigo_aprox": 896,
+     "bytes": 46939,
+     "detalhe": [
+      {
+       "arquivo": "nexus-language/nexus/backend_c_gbdk.py",
+       "linhas_fisicas": 980,
+       "linhas_nao_vazias": 910,
+       "linhas_codigo_aprox": 896,
+       "bytes": 46939,
+       "sha256": "b356e232f96a764768602add4bb733d0eac2b9863a6da67118c57a07bee03cd8"
+      }
+     ]
+    },
+    "runtime_js": {
+     "arquivos": 2,
+     "linhas_fisicas": 999,
+     "linhas_nao_vazias": 950,
+     "linhas_codigo_aprox": 922,
+     "bytes": 42983,
+     "detalhe": [
+      {
+       "arquivo": "nexus-language/nexus/runtime_core.js",
+       "linhas_fisicas": 588,
+       "linhas_nao_vazias": 548,
+       "linhas_codigo_aprox": 541,
+       "bytes": 21894,
+       "sha256": "b8d3989a20381062cb83f7acc3d78c082b14372c74ba72e1bb0c5ac09dd55adb"
+      },
+      {
+       "arquivo": "nexus-language/nexus/runtime_render.js",
+       "linhas_fisicas": 411,
+       "linhas_nao_vazias": 402,
+       "linhas_codigo_aprox": 381,
+       "bytes": 21089,
+       "sha256": "baa28e0d0563b05bb1ef684d836846b1d30de90b5fa98ced8bea880d9241a385"
+      }
+     ]
+    },
+    "runtime_gdscript": {
+     "arquivos": 1,
+     "linhas_fisicas": 1387,
+     "linhas_nao_vazias": 1331,
+     "linhas_codigo_aprox": 1306,
+     "bytes": 53969,
+     "detalhe": [
+      {
+       "arquivo": "nexus-language/nexus/runtime_main.gd",
+       "linhas_fisicas": 1387,
+       "linhas_nao_vazias": 1331,
+       "linhas_codigo_aprox": 1306,
+       "bytes": 53969,
+       "sha256": "ef2e00a28e047ec51b06979e6949d9590b6edfbb8a505d0e6aa9b7773a079d8c"
+      }
+     ]
+    },
+    "runtime_c": {
+     "arquivos": 1,
+     "linhas_fisicas": 1292,
+     "linhas_nao_vazias": 1267,
+     "linhas_codigo_aprox": 1235,
+     "bytes": 45603,
+     "detalhe": [
+      {
+       "arquivo": "nexus-language/nexus/runtime_main.c",
+       "linhas_fisicas": 1292,
+       "linhas_nao_vazias": 1267,
+       "linhas_codigo_aprox": 1235,
+       "bytes": 45603,
+       "sha256": "48ecd71733f300a6a23a9e6895678cbf515cb9ec278911f9b1e18f14af2396c1"
+      }
+     ]
+    },
+    "testes": {
+     "arquivos": 6,
+     "linhas_fisicas": 1037,
+     "linhas_nao_vazias": 927,
+     "linhas_codigo_aprox": 885,
+     "bytes": 40361,
+     "detalhe": [
+      {
+       "arquivo": "nexus-language/tests/emu_rom.py",
+       "linhas_fisicas": 176,
+       "linhas_nao_vazias": 147,
+       "linhas_codigo_aprox": 145,
+       "bytes": 5591,
+       "sha256": "878c7de9c6dc329e141980e7a1fe4022a5dab26ed97d9a2f6bc2fc186c83f246"
+      },
+      {
+       "arquivo": "nexus-language/tests/test_backend_c_gbdk.py",
+       "linhas_fisicas": 198,
+       "linhas_nao_vazias": 173,
+       "linhas_codigo_aprox": 164,
+       "bytes": 8258,
+       "sha256": "d50b15d11e36ac2456df089b93a832ec20774c97c61c8943770f34eb305284c0"
+      },
+      {
+       "arquivo": "nexus-language/tests/test_backend_gdscript.py",
+       "linhas_fisicas": 217,
+       "linhas_nao_vazias": 191,
+       "linhas_codigo_aprox": 179,
+       "bytes": 8489,
+       "sha256": "5d1fa91ab65d975955109b8dc4e4306458ba8c2b8ed81e5d3d504fcbe61a69c9"
+      },
+      {
+       "arquivo": "nexus-language/tests/test_nexus.py",
+       "linhas_fisicas": 175,
+       "linhas_nao_vazias": 157,
+       "linhas_codigo_aprox": 155,
+       "bytes": 6791,
+       "sha256": "d3fa9a1be6dc0280aee4f01bcbad2b2b0cff5e88bc212be20458b2f374e0dccb"
+      },
+      {
+       "arquivo": "nexus-language/tests/benchmark.js",
+       "linhas_fisicas": 41,
+       "linhas_nao_vazias": 41,
+       "linhas_codigo_aprox": 38,
+       "bytes": 1714,
+       "sha256": "005d59fca06512675b2a56c9048b7c141efa1c24746c2bd03b46a7146d84802b"
+      },
+      {
+       "arquivo": "nexus-language/tests/sim.js",
+       "linhas_fisicas": 230,
+       "linhas_nao_vazias": 218,
+       "linhas_codigo_aprox": 204,
+       "bytes": 9518,
+       "sha256": "a1bfaf49c8832a7de82a1ac72f7948bb66034097e7ff7cc4e949860deff8f07e"
+      }
+     ]
+    }
+   },
+   "compilador_nucleo_linhas": 795,
+   "backends_3_linhas": 1285,
+   "runtimes_3_linhas": 3678,
+   "fonte_jogo_linhas": 254,
+   "TOTAL_nexus_primeiro_jogo_3_destinos_linhas": 6012,
+   "testes_linhas_a_parte": 1037,
+   "TOTAL_com_testes_linhas": 7049,
+   "custo_incremental_por_destino_linhas": {
+    "navegador_js": 1099,
+    "apk_gdscript": 1592,
+    "rom_c": 2272
+   },
+   "notas_sem_maquiagem": [
+    "templates (HTML, project.godot, export_presets.cfg, main.tscn, prelude C, pixel-art) vivem DENTRO dos backends e ja estao nas linhas dos backends; nao sao somados de novo aqui",
+    "o backend C (980 linhas na Fase 6) inclui analisador do subconjunto ROM, gerador de tabelas/tilemaps e pixel-art por codigo — nao e so 'colar o runtime'",
+    "testes ficam a parte: sao custo real de engenharia, mas nao entram no artefato; o total com testes esta declarado",
+    "ferramentas de terceiros (Godot, GBDK, Android SDK, Python, Node) NAO sao contadas como linhas da Nexus em nenhum dos lados"
+   ]
+  },
+  "arquivos_gerados_em_disco_MEDIDO": {
+   "html_publicado": {
+    "arquivo": "your_files/nexus-language/marco0/nexus-reino-partido.html",
+    "linhas_fisicas": 1075,
+    "linhas_nao_vazias": 1021,
+    "linhas_codigo_aprox": 1021,
+    "bytes": 59663,
+    "sha256": "e156beedc0136be75499482c1eeb7a1ea61908381f3308d1b171400016106f25"
+   },
+   "build/game-core.js": {
+    "arquivo": "nexus-language/build/game-core.js",
+    "linhas_fisicas": 591,
+    "linhas_nao_vazias": 550,
+    "linhas_codigo_aprox": 543,
+    "bytes": 34800,
+    "sha256": "f75a1ecadbcd2743c149cb136724faf050d2ac5f5c0f45b4910efa5de4d2eea7"
+   },
+   "build/godot/main.gd": {
+    "arquivo": "nexus-language/build/godot/main.gd",
+    "linhas_fisicas": 1387,
+    "linhas_nao_vazias": 1331,
+    "linhas_codigo_aprox": 1306,
+    "bytes": 66788,
+    "sha256": "1c81505c8bdf3a86cc4698567f6495db83004402445011603dde4969346d9e8e"
+   },
+   "build/godot/project.godot": {
+    "arquivo": "nexus-language/build/godot/project.godot",
+    "linhas_fisicas": 26,
+    "linhas_nao_vazias": 19,
+    "linhas_codigo_aprox": 17,
+    "bytes": 699,
+    "sha256": "0dc589cd5acc4eef2d089b66e427a916c900ae0597f7b32751c6afdfd58ed920"
+   },
+   "build/godot/export_presets.cfg": {
+    "arquivo": "nexus-language/build/godot/export_presets.cfg",
+    "linhas_fisicas": 63,
+    "linhas_nao_vazias": 60,
+    "linhas_codigo_aprox": 60,
+    "bytes": 1783,
+    "sha256": "009ea2184c1b8befee45d9e63a11cbb10f94724f6921aa80263838e60d68b833"
+   },
+   "build/godot/main.tscn": {
+    "arquivo": "nexus-language/build/godot/main.tscn",
+    "linhas_fisicas": 6,
+    "linhas_nao_vazias": 4,
+    "linhas_codigo_aprox": 4,
+    "bytes": 181,
+    "sha256": "585d0dfbef6fec6aadeedec451e76e5419b8e721a9027d7aa979837a8397f346"
+   },
+   "build/gb/main.c": {
+    "arquivo": "nexus-language/build/gb/main.c",
+    "linhas_fisicas": 1637,
+    "linhas_nao_vazias": 1594,
+    "linhas_codigo_aprox": 1545,
+    "bytes": 84965,
+    "sha256": "271b91df7052409eac83f01cae838fccaf9863ceca04b4c7b590a965f0939611"
+   }
+  }
+ },
+ "criterio3": {
+  "escrito_a_mao_em_nexus_MEDIDO": {
+   "linhas": 254,
+   "arquivos": 2,
+   "arquivos_nomes": [
+    "game/reino-partido.nx (logica)",
+    "game/mundo.nxd (conteudo como dado)"
+   ],
+   "arquivos_de_configuracao": 0,
+   "configuracao_dentro_da_fonte": "3 capabilities + 10 actions com binds + 3 rules + 4 systems, declarados no proprio .nx (ja nas linhas contadas)",
+   "detalhe": {
+    "arquivos": 2,
+    "linhas_fisicas": 254,
+    "linhas_nao_vazias": 236,
+    "linhas_codigo_aprox": 230,
+    "bytes": 7289,
+    "detalhe": [
+     {
+      "arquivo": "nexus-language/game/reino-partido.nx",
+      "linhas_fisicas": 97,
+      "linhas_nao_vazias": 87,
+      "linhas_codigo_aprox": 84,
+      "bytes": 2339,
+      "sha256": "423848f3c4ec8574ca6cd0172e89d8be9d5a43680ad3335d8795e380cbfc273c"
+     },
+     {
+      "arquivo": "nexus-language/game/mundo.nxd",
+      "linhas_fisicas": 157,
+      "linhas_nao_vazias": 149,
+      "linhas_codigo_aprox": 146,
+      "bytes": 4950,
+      "sha256": "015c0eb55c44c12d043a1fcec7484311855d3dc28db1cfaf657548af955bde52"
+     }
+    ]
+   }
+  },
+  "conteudo_dado_vs_codigo_item_a_item": [
+   {
+    "categoria": "areas",
+    "itens_na_nir_MEDIDO": 4,
+    "linhas_declarantes_no_nxd_MEDIDO": 20,
+    "piso_manual_entradas_tabela_PISO": 4,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   },
+   {
+    "categoria": "plataformas",
+    "itens_na_nir_MEDIDO": 38,
+    "linhas_declarantes_no_nxd_MEDIDO": 38,
+    "piso_manual_entradas_tabela_PISO": 38,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   },
+   {
+    "categoria": "portais",
+    "itens_na_nir_MEDIDO": 6,
+    "linhas_declarantes_no_nxd_MEDIDO": 6,
+    "piso_manual_entradas_tabela_PISO": 6,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   },
+   {
+    "categoria": "inimigos",
+    "itens_na_nir_MEDIDO": 29,
+    "linhas_declarantes_no_nxd_MEDIDO": 29,
+    "piso_manual_entradas_tabela_PISO": 29,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   },
+   {
+    "categoria": "fragmentos",
+    "itens_na_nir_MEDIDO": 30,
+    "linhas_declarantes_no_nxd_MEDIDO": 4,
+    "piso_manual_entradas_tabela_PISO": 30,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   },
+   {
+    "categoria": "moedas",
+    "itens_na_nir_MEDIDO": 64,
+    "linhas_declarantes_no_nxd_MEDIDO": 4,
+    "piso_manual_entradas_tabela_PISO": 64,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   },
+   {
+    "categoria": "segredos",
+    "itens_na_nir_MEDIDO": 6,
+    "linhas_declarantes_no_nxd_MEDIDO": 6,
+    "piso_manual_entradas_tabela_PISO": 6,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   },
+   {
+    "categoria": "decoracoes",
+    "itens_na_nir_MEDIDO": 13,
+    "linhas_declarantes_no_nxd_MEDIDO": 13,
+    "piso_manual_entradas_tabela_PISO": 13,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   },
+   {
+    "categoria": "missoes",
+    "itens_na_nir_MEDIDO": 6,
+    "linhas_declarantes_no_nxd_MEDIDO": 6,
+    "piso_manual_entradas_tabela_PISO": 6,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   },
+   {
+    "categoria": "itens_loja",
+    "itens_na_nir_MEDIDO": 5,
+    "linhas_declarantes_no_nxd_MEDIDO": 5,
+    "piso_manual_entradas_tabela_PISO": 5,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   },
+   {
+    "categoria": "desbloqueios",
+    "itens_na_nir_MEDIDO": 3,
+    "linhas_declarantes_no_nxd_MEDIDO": 3,
+    "piso_manual_entradas_tabela_PISO": 3,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   },
+   {
+    "categoria": "chefoes",
+    "itens_na_nir_MEDIDO": 1,
+    "linhas_declarantes_no_nxd_MEDIDO": 6,
+    "piso_manual_entradas_tabela_PISO": 1,
+    "leitura": "em Nexus e dado declarado (scatter gera varios itens por linha); no manual em estilo tabela seria pelo menos 1 entrada de dados/codigo por item — humano poderia gerar por laco, por isso isto e PISO do estilo tabela, nao prova de esforco"
+   }
+  ],
+  "pisos_manuais_PISO": {
+   "gdscript_apk_PISO": {
+    "piso_duro_linhas": 1482,
+    "composicao_piso_duro": "main.gd gerado (1387, com a NIR inteira comprimida em 1 linha) + project.godot/export_presets.cfg/main.tscn (95)",
+    "piso_legivel_linhas": 3191,
+    "composicao_piso_legivel": "idem, mas com o conteudo escrito de forma legivel (1710 linhas de dados em vez de 1 linha gigante de JSON)",
+    "arquivos_minimos": 5,
+    "arquivos": [
+     "main.gd",
+     "main.tscn",
+     "project.godot",
+     "export_presets.cfg",
+     "icon.png (asset binario)"
+    ],
+    "configuracoes_a_mao": "project.godot + export_presets.cfg (95 linhas incl. main.tscn): pacote, versao, arquitetura, permissoes, orientacao, renderer"
+   },
+   "c_gbdk_rom_PISO": {
+    "piso_linhas": 1637,
+    "composicao": "main.c gerado (1637 = runtime C 1292 + tabelas de conteudo/graficos/prelude gerados pelo backend); humano escreveria pelo menos isso em C",
+    "arquivos_minimos": 1,
+    "arquivos": [
+     "main.c (+ comando/Makefile do lcc com flags de cartucho MBC5+RAM+BATERIA, nao contado em linhas)"
+    ],
+    "configuracoes_a_mao": "flags do lcc (tipo de cartucho, RAM, titulo, CGB) — 1 comando, 0 arquivos de config contados"
+   },
+   "js_navegador_PISO": {
+    "piso_duro_linhas": 1075,
+    "composicao_piso_duro": "HTML gerado (1075 linhas, NIR em 1 linha) = template/CSS/botoes + runtime JS 999",
+    "piso_legivel_linhas": 2784,
+    "arquivos_minimos": 1,
+    "arquivos": [
+     "index.html unico"
+    ],
+    "configuracoes_a_mao": "nenhum arquivo de config; viewport/CSS/botoes de toque dentro do proprio HTML (ja nas linhas)"
+   }
+  },
+  "comparacoes": {
+   "fonte_nexus_linhas_MEDIDO": 254,
+   "soma_pisos_manuais_3_destinos_duro_PISO": 4194,
+   "soma_pisos_manuais_3_destinos_legivel_PISO": 7612,
+   "razao_fonte_vs_soma_pisos_duros": 16.51,
+   "razao_fonte_vs_soma_pisos_legiveis": 29.97,
+   "custo_total_nexus_1o_jogo_MEDIDO": 6012,
+   "leitura_honesta": [
+    "para o AUTOR DO JOGO (compilador ja existente): 254 linhas em 2 arquivos, 0 config, geram os 3 destinos; o manual escreveria pelo menos o piso de cada destino, 3 vezes, com o conteudo repetido em cada um",
+    "para quem constroi TUDO do zero no 1o jogo: o custo total Nexus (compilador+backends+runtimes+fonte, MEDIDO) e da mesma ordem da soma dos pisos manuais dos 3 destinos (PISO) — a vantagem nao e o 1o jogo, e o reuso: o 2o jogo paga so a fonte nova, e um destino novo paga so backend+runtime dele",
+    "piso duro subconta o manual (conteudo em 1 linha gigante de JSON nao e como humano escreve); piso legivel e a comparacao justa de leitura, ainda assim piso",
+    "nenhum jogo manual equivalente foi escrito: todo numero manual aqui e piso derivado do gerado, nunca medicao"
+   ]
+  }
+ },
+ "apoio": {
+  "html": {
+   "caminho": "your_files/nexus-language/marco0/nexus-reino-partido.html",
+   "bytes_MEDIDO": 59663,
+   "sha256": "e156beedc0136be75499482c1eeb7a1ea61908381f3308d1b171400016106f25"
+  },
+  "apk": {
+   "caminho": "your_files/nexus-language/fase5/nexus-reino-partido.apk",
+   "bytes_MEDIDO": 27525951,
+   "sha256": "9a368008a061fa6d9dc8ac314aec8433af1d5494d84b0b67ae378869eebf4dcf"
+  },
+  "rom_gbc": {
+   "caminho": "your_files/nexus-language/fase6/nexus-reino-partido.gbc",
+   "bytes_MEDIDO": 32768,
+   "sha256": "d7c6d2a5bd322936d3792435975a7a4e71f250274fdb332c302e62791583f273"
+  },
+  "rom_build": {
+   "caminho": "nexus-language/build/gb/nexus-reino-partido.gbc",
+   "bytes_MEDIDO": 32768,
+   "sha256": "d7c6d2a5bd322936d3792435975a7a4e71f250274fdb332c302e62791583f273"
+  },
+  "rom_cabecalho_MEDIDO": {
+   "titulo": "NEXUS REINO",
+   "cgb": 128,
+   "tipo_cartucho": 27,
+   "rom_size_code": 0,
+   "ram_size_code": 2,
+   "tamanho_bytes": 32768,
+   "header_checksum_ok": true,
+   "global_checksum_ok": true
+  },
+  "rom_publicada_igual_build_MEDIDO": true,
+  "apk_aapt_MEDIDO": {
+   "aapt": "tools/central-jogos/apk-godot-gdevelop/android-sdk/build-tools/36.1.0/aapt",
+   "dump_permissions_saida": [
+    "package: com.maycon.nexusreinopartido"
+   ],
+   "permissoes_declaradas": [],
+   "total_permissoes": 0,
+   "badging_resumo": {
+    "package": "package: name='com.maycon.nexusreinopartido' versionCode='1' versionName='1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+    "sdkVersion": "sdkVersion:'24'",
+    "targetSdkVersion": "targetSdkVersion:'36'",
+    "application-label": "application-label:'Nexus: Reino Partido'",
+    "native-code": "native-code: 'arm64-v8a'"
+   }
+  },
+  "tempos_compilacao_MEDIDO": {
+   "compile_game_fonte_para_nir_s": {
+    "rodadas": 5,
+    "mediana": 0.0035,
+    "min": 0.0035,
+    "max": 0.0161
+   },
+   "build_html_e_core_js_s": 0.0018,
+   "html_regenerado_igual_publicado_MEDIDO": true,
+   "core_regenerado_igual_build_MEDIDO": true,
+   "gerar_projeto_godot_s": 0.0861,
+   "main_gd_regenerado_igual_build_MEDIDO": true,
+   "exportar_apk_godot_s": 20.2,
+   "apk_temp_ok": true,
+   "apk_temp_bytes": 27525951,
+   "apk_temp_igual_publicado_bytes": true,
+   "gerar_projeto_c_gbdk_s": 0.0966,
+   "main_c_regenerado_igual_build_MEDIDO": true,
+   "compilar_rom_gbdk_s": 36.13,
+   "rom_temp_ok": true,
+   "rom_temp_bytes": 32768,
+   "rom_temp_sha256": "d7c6d2a5bd322936d3792435975a7a4e71f250274fdb332c302e62791583f273",
+   "rom_temp_igual_publicada_MEDIDO": true,
+   "rom_temp_cabecalho": {
+    "titulo": "NEXUS REINO",
+    "cgb": 128,
+    "tipo_cartucho": 27,
+    "rom_size_code": 0,
+    "ram_size_code": 2,
+    "tamanho_bytes": 32768,
+    "header_checksum_ok": true,
+    "global_checksum_ok": true
+   },
+   "nota": "tempos da VM, builds em temp; exportacao APK inclui subir o Godot headless; nao e tempo no G9 Play"
+  },
+  "testes_rerodados_MEDIDO": {
+   "unittest": {
+    "comando": "python3 -m unittest discover -s tests",
+    "exit_code": 0,
+    "testes_rodados": 24,
+    "tempo_reportado_s": 0.354,
+    "tempo_parede_s": 0.51,
+    "resultado": "OK",
+    "cauda_stderr": [
+     "Ran 24 tests in 0.354s",
+     "",
+     "OK"
+    ]
+   },
+   "node_sim": {
+    "comando": "node tests/sim.js (usa build/game-core.js em disco; frescor conferido em tempos.core_regenerado_igual_build)",
+    "exit_code": 0,
+    "verificacoes_passaram": 57,
+    "verificacoes_falharam": 0,
+    "tempo_parede_s": 0.22
+   }
+  }
+ },
+ "conferencia_cruzada_fase6": {
+  "fonte_total_antigo": 254,
+  "fonte_total_recontado": 254,
+  "itens_total_antigo": 205,
+  "itens_total_recontado": 205,
+  "runtimes_antigos": {
+   "navegador_js": 999,
+   "apk_gdscript": 1387,
+   "rom_c": 1292
+  },
+  "runtimes_recontados": {
+   "navegador_js": 999,
+   "apk_gdscript": 1387,
+   "rom_c": 1292
+  },
+  "bate": true
+ },
+ "limites": [
+  "linhas fisicas != esforco: linha longa de JSON e linha curta de codigo contam igual; por isso piso duro e piso legivel coexistem",
+  "nenhum equivalente manual foi escrito; todo numero manual e PISO derivado do artefato gerado, nunca medicao",
+  "runtime gerado pode ser mais verboso (ou mais enxuto) que o que um humano escreveria; o piso assume 'pelo menos isto', nao 'exatamente isto'",
+  "conteudo em tabela item-a-item e o estilo assumido no piso; humano com lacos/scatter proprio escreveria menos linhas de dados (e mais codigo de geracao) — nao medido",
+  "custo de aprender Nexus/Godot/GBDK, depurar e testar no aparelho nao entra em nenhuma contagem de linhas",
+  "tempos e testes sao da VM; desempenho/jogabilidade no Moto G9 Play so o teste do Maycon prova",
+  "linhas_codigo_aprox exclui branco/comentario por prefixo; docstring Python conta como codigo (aproximacao igual para todos)"
+ ]
+}

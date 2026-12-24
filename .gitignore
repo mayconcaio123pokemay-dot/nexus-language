@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+*.apk
+*.gbc
+*.html
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*

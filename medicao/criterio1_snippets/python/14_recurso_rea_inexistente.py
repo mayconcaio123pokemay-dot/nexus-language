@@ -1,0 +1,1 @@
+open("narnia.png")

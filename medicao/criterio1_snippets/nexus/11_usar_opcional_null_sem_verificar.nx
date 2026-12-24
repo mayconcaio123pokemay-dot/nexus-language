@@ -1,0 +1,11 @@
+
+game "Teste" version 1
+capability save
+action jump bind touch "PULAR" key "Space"
+entity Player {
+  state hp: int = 100 saved
+  state target: Entity? = none
+  on attack { use target }
+  on hurt(amount: int) { set hp = hp - amount }
+}
+system Physics { gravity 1800 }
